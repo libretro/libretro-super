@@ -10,7 +10,7 @@ categories = "Emulator"
 systemname = "Saturn"
 systemid = "sega_saturn"
 database = "Sega - Saturn"
-license = "GPLv2"
+license = "GPL-2.0-or-later"
 permissions = ""
 display_version = "v0.9.45.1"
 
