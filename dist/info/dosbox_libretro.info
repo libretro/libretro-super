@@ -1,12 +1,12 @@
 # Software Information
-display_name = "DOS (DOSBox)"
-authors = "DOSBox Team"
-supported_extensions = "exe|com|bat|conf"
-corename = "DOSBox"
+display_name = "DOS (DOSBox-X)"
+authors = "DOSBox Team|DOSBox-X Team"
+supported_extensions = "exe|com|bat|conf|img|ima|vhd|iso|cue|chd|zip|7z"
+corename = "DOSBox-X"
 categories = "Emulator"
 license = "GPLv2"
 permissions = ""
-display_version = "SVN"
+display_version = "2026.12.01"
 
 # Hardware Information
 manufacturer = "Microsoft"
@@ -31,4 +31,4 @@ disk_control = "false"
 is_experimental = "false"
 needs_kbd_mouse_focus = "true"
 
-description = "A port of the mature and well-known DOSBox emulator to libretro. This core is based on an older snapshot of the upstream code and, as a result, many users will have a better experience with the DOSBox-SVN, DOSBox-Core or DOSBox-Pure cores. This core provides a more traditional DOSBox experience vs the DOSBox-Pure core, which is focused on providing a turnkey, game-focused libretro experience."
+description = "A port of DOSBox-X to libretro. DOSBox-X emulates a wide range of PC hardware, from the IBM PC and PCjr through EGA/VGA and S3 SVGA cards to the NEC PC-98, with Sound Blaster and Gravis Ultrasound audio. Games can be loaded as executables, configuration files, disk and CD images, or zipped folders, which are mounted as a drive."
