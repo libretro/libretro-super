@@ -1,0 +1,32 @@
+# Software Information
+display_name = "VXP (VxpEmu)"
+authors = "VxpEmu contributors"
+supported_extensions = "vxp|axf"
+corename = "vxpemu"
+categories = "Emulator"
+license = "GPL-3.0-or-later"
+permissions = ""
+display_version = "0.1.0"
+
+# Hardware Information
+manufacturer = "Vogins / MediaTek feature phones"
+systemname = "VRE / MRE (VXP)"
+systemid = "vxp"
+
+# Libretro Features
+database = "VXP"
+supports_no_game = "false"
+firmware_count = 0
+savestate = "true"
+cheats = "false"
+input_descriptors = "true"
+memory_descriptors = "false"
+libretro_saves = "true"
+core_options = "false"
+load_subsystem = "false"
+hw_render = "false"
+needs_fullpath = "true"
+disk_control = "false"
+is_experimental = "false"
+
+description = "VxpEmu runs Vogins VRE and MediaTek MRE (.vxp) feature-phone applications with native ARM execution, RGB565 video, and phone keypad controls."
