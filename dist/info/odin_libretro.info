@@ -1,16 +1,16 @@
 # Software Information
-display_name = "Sega - Hikaru / Gaelco PowerVR (Odin)"
+display_name = "Sega - Hikaru / Gaelco (Odin)"
 authors = "Réda Chérif-Touil|Stefano Teso|WizzardSK"
 supported_extensions = "zip|7z"
 corename = "Odin"
 categories = "Emulator"
 license = "GPLv3"
 permissions = ""
-display_version = "v0.1.1"
+display_version = "v0.1.2"
 
 # Hardware Information
 manufacturer = "Sega / Gaelco"
-systemname = "Hikaru / Gaelco PowerVR"
+systemname = "Hikaru / Gaelco"
 systemid = "hikaru"
 
 # Libretro Features
