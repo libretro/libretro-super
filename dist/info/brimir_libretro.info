@@ -1,6 +1,6 @@
 # Software Information
 display_name = "Sega - Saturn/ST-V (Brimir)"
-display_version = "0.12.1"
+display_version = "0.13.0"
 authors = "coredds"
 corename = "Brimir"
 categories = "Emulator"
