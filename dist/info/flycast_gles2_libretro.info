@@ -21,7 +21,7 @@ savestate = "true"
 savestate_features = "basic"
 
 # BIOS / Firmware
-firmware_count = 8
+firmware_count = 9
 firmware0_desc = "dc/dc_boot.bin (Dreamcast BIOS)"
 firmware0_path = "dc/dc_boot.bin"
 firmware0_md5 = "e10c53c2f8b90bab96ead2d368858623"
@@ -47,6 +47,10 @@ firmware6_opt = "true"
 firmware7_desc = "dc/awbios.zip (Atomiswave BIOS from MAME)"
 firmware7_path = "dc/awbios.zip"
 firmware7_opt = "true"
+firmware8_desc = "dc/dc_flash.bin (Dreamcast Flash)"
+firmware8_path = "dc/dc_flash.bin"
+firmware8_md5 = "0a93f7940c455905bea6e392dfde92a4"
+firmware8_opt = "true"
 notes = "(!) dc_boot.bin (md5): e10c53c2f8b90bab96ead2d368858623|(!) dc_flash.bin (md5): 0a93f7940c455905bea6e392dfde92a4|(!) naomi.zip|(!) hod2bios.zip|(!) f355dlx.zip|(!) f355bios.zip|(!) airlbios.zip|(!) awbios.zip"
 required_hw_api = "OpenGL ES >= 2.0"
 
