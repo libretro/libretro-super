@@ -31,6 +31,7 @@ needs_fullpath = "true"
 firmware_count = 1
 firmware0_desc = "freej2me_plus-lr.jar (Main Application)"
 firmware0_path = "freej2me_plus-lr.jar"
+firmware0_sha1 = "a3ae578e02fef51016d26664069f02e0d676891a"
 firmware0_opt = "false"
 
 notes = "(!) Not cross-compatible with the FreeJ2ME core: settings and save data made by one do not work in the other.|[*] Save data uses a format shared with SquirrelJME."

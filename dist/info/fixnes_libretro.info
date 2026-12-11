@@ -22,6 +22,7 @@ firmware_count = 1
 firmware0_desc = "disksys.rom (Family Computer Disk System BIOS)"
 firmware0_path = "disksys.rom"
 firmware0_md5 = "ca30b50f880eb660a320674ed365ef7a"
+firmware0_sha1 = "57fe1bdee955bb48d357e463ccbf129496930b62"
 firmware0_opt = "true"
 notes = "(!) disksys.rom (md5): ca30b50f880eb660a320674ed365ef7a"
 is_experimental = "true"

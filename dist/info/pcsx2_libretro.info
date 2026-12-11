@@ -31,6 +31,7 @@ firmware0_path = "pcsx2/bios"
 firmware0_opt = "false"
 firmware1_desc = "pcsx2/resources/GameIndex.yaml (Game Database)"
 firmware1_path = "pcsx2/resources/GameIndex.yaml"
+firmware1_sha1 = "57369df9ca82a460e596cea7835c5a0797dee668"
 firmware1_opt = "true"
 notes = "[1] This only checks if the PCSX2 'bios' folder exists and is in the correct location.|[2] Because the core doesn't require any specific filename for the BIOS files,|[^] this info file cannot tell you if the content of your 'bios' folder is correct or not.|[3] Please check https://docs.libretro.com/library/lrps2/#bios for more details.|[4] The 'GameIndex.yaml' file can be downloaded from the Online Updater.|[^] But it is optional, since the core now bakes it in."
 

@@ -33,9 +33,11 @@ database = "Coleco - ColecoVision"
 firmware_count = 2
 firmware0_desc = "coleco.rom (ColecoVision BIOS)"
 firmware0_path = "coleco.rom"
+firmware0_sha1 = "45bedc4cbdeac66c7df59e9e599195c778d86a92"
 firmware0_opt = "true"
 firmware1_desc = "bioscv.rom (CreatiVision BIOS)"
 firmware1_path = "bioscv.rom"
+firmware1_sha1 = "5ac620c529e4965efb5560fe824854a44c983757"
 firmware1_opt = "true"
 
 description = "JollyCV is a multi-emulator supporting ColecoVision (including Super Game Module support), CreatiVision, and My Vision. JollyCV is fast, accurate, and highly portable."

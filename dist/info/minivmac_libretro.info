@@ -24,6 +24,7 @@ firmware_count = 1
 firmware0_desc = "MacII.ROM"
 firmware0_path = "MacII.ROM"
 firmware0_md5 = "66223be1497460f1e60885eeb35e03cc"
+firmware0_sha1 = "db6b504744281369794e26ba71a6e385cf6227fa"
 firmware0_opt = "false"
 
 notes = "(!) MacII.ROM (md5): 66223be1497460f1e60885eeb35e03cc"

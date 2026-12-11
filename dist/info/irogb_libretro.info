@@ -23,9 +23,11 @@ savestate_features = "deterministic"
 firmware_count = 2
 firmware0_desc = "dmg_boot.bin (DMG-BIOS)"
 firmware0_path = "dmg_boot.bin"
+firmware0_sha1 = "4ed31ec6b0b175bb109c0eb5fd3d193da823339f"
 firmware0_opt = "true"
 firmware1_desc = "cgb_bios.bin (CGB-BIOS)"
 firmware1_path = "cgb_bios.bin"
+firmware1_sha1 = "1293d68bf9643bc4f36954c1e80e38f39864528d"
 firmware1_opt = "true"
 
 description = "A libretro port of the IroGB Game Boy Color emulator. IroGB is a reasonably accurate CGB emulator core that operates on a clock-cycle-stepped model and passes over 95% of the test cases across three of the most widely used GB/GBC emulator test suites (mooneye/blargg/acid), with improved test coverage yet to come. The project was developed as a passion project, aiming to balance emulation accuracy with practical system requirements."

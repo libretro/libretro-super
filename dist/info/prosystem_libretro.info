@@ -33,6 +33,7 @@ is_experimental = "false"
 firmware_count = 1
 firmware0_desc = "7800 BIOS (U).rom (7800 BIOS)"
 firmware0_path = "7800 BIOS (U).rom"
+firmware0_sha1 = "d9d134bb6b36907c615a594cc7688f7bfcef5b43"
 firmware0_opt = "true"
 notes = "(!) 7800 BIOS (U).rom (md5): 0763f1ffb006ddbe32e52d497ee848ae"
 
