@@ -34,6 +34,7 @@ database = "FBNeo - Arcade Games"
 firmware_count = 1
 firmware0_desc = "fbneo/hiscore.dat (High Score support database)"
 firmware0_path = "fbneo/hiscore.dat"
+firmware0_sha1 = "1bef29ccc16eeb2e3c0759bfd2a4f86b1aba03a7"
 firmware0_opt = "true"
 notes = "(!) Homepage : https://neo-source.com/"
 

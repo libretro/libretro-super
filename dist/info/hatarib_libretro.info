@@ -20,6 +20,7 @@ systemid = "atari_st"
 firmware_count = 1
 firmware0_desc = "tos.img (Default TOS)"
 firmware0_path = "tos.img"
+firmware0_sha1 = "735793fdba07fe8d5295caa03484f6ef3de931f5"
 firmware0_opt = "true"
 
 # Notes

@@ -22,10 +22,12 @@ firmware_count = 2
 
 firmware0_desc = "bios.sms (Master System BIOS)"
 firmware0_path = "bios.sms"
+firmware0_sha1 = "c315672807d8ddb8d91443729405c766dd95cae7"
 firmware0_opt = "true"
 
 firmware1_desc = "BIOS.col (Colecovision BIOS)"
 firmware1_path = "BIOS.col"
+firmware1_sha1 = "45bedc4cbdeac66c7df59e9e599195c778d86a92"
 firmware1_opt = "true"
 
 description = "A cousin to the fast, accurate Genesis Plus GX emulator, this core specifically emulates the Sega Master System console hardware without including the Sega consoles covered by Genesis Plus GX. This can be useful for keeping different settings for SMS games, but otherwise, most users are better-served by using the combined Genesis Plus GX core."

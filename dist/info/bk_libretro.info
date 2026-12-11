@@ -28,34 +28,50 @@ firmware_count = 8
 
 firmware0_desc = "bk/B11M_BOS.ROM"
 firmware0_path = "bk/B11M_BOS.ROM"
+firmware0_md5 = "fe4627d1e3a1535874085050733263e7"
+firmware0_sha1 = "7e9a30e38d7b78981999821640a68a201bb6df01"
 firmware0_opt = "true"
 
 firmware1_desc = "bk/B11M_EXT.ROM"
 firmware1_path = "bk/B11M_EXT.ROM"
+firmware1_md5 = "dc52f365d56fa1951f5d35b1101b9e3f"
+firmware1_sha1 = "f087af69044432a1ef2431a72ac06946e32f2dd3"
 firmware1_opt = "true"
 
 firmware2_desc = "bk/BAS11M_0.ROM"
 firmware2_path = "bk/BAS11M_0.ROM"
+firmware2_md5 = "946f6f23ded03c0e26187f0b3ca75993"
+firmware2_sha1 = "9d76f3eefd64e032c763fa1ebf9cd3d9bd22317a"
 firmware2_opt = "true"
 
 firmware3_desc = "bk/BAS11M_1.ROM"
 firmware3_path = "bk/BAS11M_1.ROM"
+firmware3_md5 = "1e6637f32aa7d1de03510030cac40bcf"
+firmware3_sha1 = "34fa37599f2f9eb607390ef2458a3c22d87f09a9"
 firmware3_opt = "true"
 
 firmware4_desc = "bk/DISK_327.ROM"
 firmware4_path = "bk/DISK_327.ROM"
+firmware4_md5 = "5015228eeeb238e65da8edcd1b6dfac7"
+firmware4_sha1 = "28eefbb63047b26e4aec104aeeca74e2f9d0276c"
 firmware4_opt = "true"
 
 firmware5_desc = "bk/BASIC10.ROM"
 firmware5_path = "bk/BASIC10.ROM"
+firmware5_md5 = "3fa774326d75410a065659aea80252f0"
+firmware5_sha1 = "af7eae90c398ec12942a408fa5ac2722e331738c"
 firmware5_opt = "true"
 
 firmware6_desc = "bk/FOCAL10.ROM"
 firmware6_path = "bk/FOCAL10.ROM"
+firmware6_md5 = "5737f972e8638831ab71e9139abae052"
+firmware6_sha1 = "6386e58bc1bba5e76baec9e8a1ca4b99dc3c573f"
 firmware6_opt = "true"
 
 firmware7_desc = "bk/MONIT10.ROM"
 firmware7_path = "bk/MONIT10.ROM"
+firmware7_md5 = "95f8c41c6abf7640e35a6a03cecebd01"
+firmware7_sha1 = "4e83a94ae5155bbea14d7331a5a8db82457bd5ae"
 firmware7_opt = "true"
 
 notes = "(!) bk/B11M_BOS.ROM (md5): fe4627d1e3a1535874085050733263e7|(!) bk/B11M_EXT.ROM (md5): dc52f365d56fa1951f5d35b1101b9e3f|(!) bk/BAS11M_0.ROM (md5): 946f6f23ded03c0e26187f0b3ca75993|(!) bk/BAS11M_1.ROM (md5): 1e6637f32aa7d1de03510030cac40bcf|(!) bk/DISK_327.ROM (md5): 5015228eeeb238e65da8edcd1b6dfac7|(!) bk/BASIC10.ROM (md5): 3fa774326d75410a065659aea80252f0|(!) bk/FOCAL10.ROM (md5): 5737f972e8638831ab71e9139abae052|(!) bk/MONIT10.ROM (md5): 95f8c41c6abf7640e35a6a03cecebd01"

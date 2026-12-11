@@ -34,9 +34,11 @@ is_experimental = "true"
 firmware_count = 2
 firmware0_desc = "70004.bin (V.Flash boot ROM, German)"
 firmware0_path = "flashem/70004.bin"
+firmware0_md5 = "f19e090723accb3353a7c4bef342af71"
 firmware0_opt = "true"
 firmware1_desc = "vflash_us.bin (V.Flash boot ROM, US)"
 firmware1_path = "flashem/vflash_us.bin"
+firmware1_md5 = "60b1ef08a7f3a795d66f2cf41140901b"
 firmware1_opt = "true"
 
 notes = "(!) One boot ROM is needed, either of them.|(!) 70004.bin (md5): f19e090723accb3353a7c4bef342af71|(!) vflash_us.bin (md5): 60b1ef08a7f3a795d66f2cf41140901b|(!) Open the game's .cue, with its .bin beside it. An .iso lacks the raw sector bytes the console checks and may not boot.|(!) Controls: d-pad is the stick, A red, B yellow, X green, Y blue, Start is Enter."

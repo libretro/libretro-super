@@ -32,9 +32,11 @@ is_experimental = "false"
 # Firmware Information
 firmware0_desc = "8.BIN (Font ROM)"
 firmware0_path = "BBKEmu/A4980/8.BIN"
+firmware0_sha1 = "062067e6d661c3d3e10d910435be4a59db1bee9f"
 firmware0_opt = "true"
 firmware1_desc = "E.BIN (OS ROM)"
 firmware1_path = "BBKEmu/A4980/E.BIN"
+firmware1_sha1 = "b486b6eda5cd7e79bb5605d1fbe36eb88bfc6724"
 firmware1_opt = "true"
 
 description = "BBKEmu is an emulator for BBK electronic dictionary game platform. Games run on the 6502 CPU with the BBK OS ROM providing system calls for LCD, keyboard, audio and timer hardware. Requires font ROM (8.BIN) and OS ROM (E.BIN) from a physical BBK device in system/BBKEmu/<model>/ directory."

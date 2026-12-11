@@ -33,6 +33,8 @@ is_experimental = "false"
 firmware_count = 1
 firmware0_desc = "upd7801g.s01 (Super Cassette Vision BIOS)"
 firmware0_path = "upd7801g.s01"
+firmware0_md5 = "635a978fd40db9a18ee44eff449fc126"
+firmware0_sha1 = "6e89d1227581c76441a53d605f9e324185f1da33"
 firmware0_opt = "false"
 
 description = "A libretro core for the EPOCH Super Cassette Vision, the 1984 Japanese console also sold in France in 1984 as the YENO Super Cassette Vision. A system BIOS is required. Cartridges are dumped as a single file or as numbered parts, and the core converts them to its own .cart format, which records the bank layout that a raw dump cannot carry."

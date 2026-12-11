@@ -34,6 +34,8 @@ is_experimental = "false"
 firmware_count = 1
 firmware0_desc = "ppge_atlas.zim (PPSSPP Data ROM)"
 firmware0_path = "PPSSPP/ppge_atlas.zim"
+firmware0_md5 = "866855cc330b9b95cc69135fb7b41d38"
+firmware0_sha1 = "30a33f3651f8e1b0967a5dfe6ff714baebcce41a"
 firmware0_opt = "false"
 notes = "(!) ppge_atlas.zim (md5): 866855cc330b9b95cc69135fb7b41d38|(!) PPSSPP requires the asset files, lang folder, and flash0 folder inside the 'system\PPSSPP' directory.|(!) Check https://docs.libretro.com/library/ppsspp/#bios to find out how to get the assets files."
 

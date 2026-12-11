@@ -35,46 +35,57 @@ firmware_count = 11
 
 firmware0_desc = "np2kai/font.bmp (needed to display text)"
 firmware0_path = "np2kai/font.bmp"
+firmware0_sha1 = "b4f14e58030ed40fff2dc312b58ea4440bdf8cc5"
 firmware0_opt = "true"
 
 firmware1_desc = "np2kai/FONT.ROM (alt font file)"
 firmware1_path = "np2kai/FONT.ROM"
+firmware1_sha1 = "78ba9960f135372825ab7244b5e4e73a810002ff"
 firmware1_opt = "true"
 
 firmware2_desc = "np2kai/bios.rom"
 firmware2_path = "np2kai/bios.rom"
+firmware2_sha1 = "76a7360502fa0296ea93b4c537174610a834d367"
 firmware2_opt = "true"
 
 firmware3_desc = "np2kai/itf.rom"
 firmware3_path = "np2kai/itf.rom"
+firmware3_sha1 = "a2fb11c000ed7c976520622cfb7940ed6ddc904e"
 firmware3_opt = "true"
 
 firmware4_desc = "np2kai/sound.rom"
 firmware4_path = "np2kai/sound.rom"
+firmware4_sha1 = "d5dbc4fea3b8367024d363f5351baecd6adcd8ef"
 firmware4_opt = "true"
 
 firmware5_desc = "np2kai/2608_BD.WAV (YM2608 rhythm sample)"
 firmware5_path = "np2kai/2608_BD.WAV"
+firmware5_sha1 = "0a56c142ef40cec50f3ee56a6e42d0029c9e2818"
 firmware5_opt = "true"
 
 firmware6_desc = "np2kai/2608_SD.WAV (YM2608 rhythm sample)"
 firmware6_path = "np2kai/2608_SD.WAV"
+firmware6_sha1 = "3c79663ef74c0b0439d13351326eb1c52a657008"
 firmware6_opt = "true"
 
 firmware7_desc = "np2kai/2608_TOP.WAV (YM2608 rhythm sample)"
 firmware7_path = "np2kai/2608_TOP.WAV"
+firmware7_sha1 = "aa4a8f766a86b830687d5083fd3b9db0652f46fc"
 firmware7_opt = "true"
 
 firmware8_desc = "np2kai/2608_HH.WAV (YM2608 rhythm sample)"
 firmware8_path = "np2kai/2608_HH.WAV"
+firmware8_sha1 = "12f676cef249b82480b6f19c454e234b435ca7b6"
 firmware8_opt = "true"
 
 firmware9_desc = "np2kai/2608_TOM.WAV (YM2608 rhythm sample)"
 firmware9_path = "np2kai/2608_TOM.WAV"
+firmware9_sha1 = "9513fb4a3f41e75a972a273a5104cbd834c1e2c5"
 firmware9_opt = "true"
 
 firmware10_desc = "np2kai/2608_RIM.WAV (YM2608 rhythm sample)"
 firmware10_path = "np2kai/2608_RIM.WAV"
+firmware10_sha1 = "c65592330c9dd84011151daed52f9aec926b7e56"
 firmware10_opt = "true"
 
 notes = "JOY2KEY buttons mapping: A=x B=z X=space Y=lctrl|L=backspace R=rshift SELECT=escape START=return|Keep 'end' key down when booting for machine options.|Many games need GDC set as 2.5Mhz there."

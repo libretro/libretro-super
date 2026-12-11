@@ -33,6 +33,8 @@ is_experimental = "false"
 firmware_count = 1
 firmware0_desc = "bios.min (Pokemon Mini BIOS)"
 firmware0_path = "bios.min"
+firmware0_md5 = "1e4fb124a3a886865acb574f388c803d"
+firmware0_sha1 = "daad4113713ed776fbd47727762bca81ba74915f"
 firmware0_opt = "true"
 notes = "Suggested md5sum:|1e4fb124a3a886865acb574f388c803d = bios.min"
 

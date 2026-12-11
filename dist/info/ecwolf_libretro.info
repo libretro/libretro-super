@@ -14,6 +14,8 @@ permissions = ""
 firmware_count = 1
 firmware0_desc = "ecwolf.pk3 (ECWolf System File)"
 firmware0_path = "ecwolf.pk3"
+firmware0_md5 = "c011b428819eea4a80b455c245a5a04d"
+firmware0_sha1 = "9259b87edfe9b9f6d0749788a75a6ccf158f50aa"
 notes = "(!) ecwolf.pk3 (md5): c011b428819eea4a80b455c245a5a04d"
 
 # Libretro Features

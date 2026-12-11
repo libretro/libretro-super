@@ -21,9 +21,13 @@ supports_no_game = "false"
 firmware_count = 2
 firmware0_desc = "dmg_boot.bin (Game Boy boot ROM)"
 firmware0_path = "dmg_boot.bin"
+firmware0_md5 = "32fbbd84168d3482956eb3c5051637f5"
+firmware0_sha1 = "4ed31ec6b0b175bb109c0eb5fd3d193da823339f"
 firmware0_opt = "true"
 firmware1_desc = "cgb_boot.bin (Game Boy Color boot ROM)"
 firmware1_path = "cgb_boot.bin"
+firmware1_md5 = "dbfce9db9deaa2567f6a84fde55f9680"
+firmware1_sha1 = "1293d68bf9643bc4f36954c1e80e38f39864528d"
 firmware1_opt = "true"
 notes = "(!) dmg_boot.bin (md5): 32fbbd84168d3482956eb3c5051637f5|(!) cgb_boot.bin (md5): dbfce9db9deaa2567f6a84fde55f9680"
 

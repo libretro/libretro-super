@@ -100,6 +100,7 @@ firmware21_path = "fbneo/channelf.zip"
 firmware21_opt = "true"
 firmware22_desc = "fbneo/hiscore.dat (High Score support database)"
 firmware22_path = "fbneo/hiscore.dat"
+firmware22_sha1 = "1bef29ccc16eeb2e3c0759bfd2a4f86b1aba03a7"
 firmware22_opt = "true"
 notes = "(!) The BIOS files can also be inside the ROM directory or the root of SYSTEM directory.|(!) Homepage : https://neo-source.com/"
 

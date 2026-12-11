@@ -35,4 +35,5 @@ description = "mgba-splitscreen: 2-4 linked Game Boy Advance emulator instances 
 firmware_count = 1
 firmware0_desc = "gba_bios.bin (Game Boy Advance BIOS)"
 firmware0_path = "gba_bios.bin"
+firmware0_sha1 = "300c20df6731a33952ded8c436f7f186d25d3492"
 firmware0_opt = "true"

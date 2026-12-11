@@ -22,6 +22,8 @@ is_experimental = "true"
 firmware_count = 1
 firmware0_desc = "gbc_bios.bin (Game Boy Color BIOS)"
 firmware0_path = "gbc_bios.bin"
+firmware0_md5 = "dbfce9db9deaa2567f6a84fde55f9680"
+firmware0_sha1 = "1293d68bf9643bc4f36954c1e80e38f39864528d"
 firmware0_opt = "true"
 notes = "(!) gbc_bios.bin (md5): dbfce9db9deaa2567f6a84fde55f9680"
 

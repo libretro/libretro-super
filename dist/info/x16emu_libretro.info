@@ -33,6 +33,7 @@ is_experimental = "true"
 firmware_count = 1
 firmware0_desc = "x16/rom.bin (Commander X16 KERNAL ROM)"
 firmware0_path = "x16/rom.bin"
+firmware0_sha1 = "5fcf5b992b1c67ebac71254a6b579adde9dae09f"
 firmware0_opt = "false"
 
 notes = "(!) x16/rom.bin: the KERNAL ROM from an x16emu release (github.com/X16Community/x16-emulator/releases), in the system directory.|(!) .img: SD card image; the KERNAL runs AUTOBOOT.X16 from it.|(!) .prg / .bas: loaded and run at start and after every reset. Files next to the content are reachable as device 8.|(!) The RTC NVRAM (KERNAL settings) is kept as the save RAM (.srm).|(!) Use Game Focus (Scroll Lock) to type on the X16 keyboard."

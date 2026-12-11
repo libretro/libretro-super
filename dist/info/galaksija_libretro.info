@@ -18,14 +18,17 @@ firmware_count = 3
 
 firmware0_desc = "CHRGEN.BIN (Character ROM)"
 firmware0_path = "galaksija/CHRGEN.BIN"
+firmware0_sha1 = "cc73b0386b84383b4841e58a1c328cb67b0121d8"
 firmware0_opt = "true"
 
 firmware1_desc = "ROM1.BIN (Base ROM)"
 firmware1_path = "galaksija/ROM1.BIN"
+firmware1_sha1 = "aea7a4c0c7ffe1f212f7b9faecfd728862ac6904"
 firmware1_opt = "true"
 
 firmware2_desc = "ROM2.BIN (Extensions)"
 firmware2_path = "galaksija/ROM2.BIN"
+firmware2_sha1 = "1bae895fbdd658cfb56c53cc2139282cc1e778de"
 firmware2_opt = "true"
 
 # Libretro Features

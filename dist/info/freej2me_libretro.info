@@ -31,6 +31,7 @@ needs_fullpath = "true"
 firmware_count = 1
 firmware0_desc = "freej2me-lr.jar"
 firmware0_path = "freej2me-lr.jar"
+firmware0_sha1 = "fb231192894e2fd17a5799fbbdf86a4696951bce"
 firmware0_opt = "false"
 
 description = "A port of FreeJ2ME to libretro. This core emulates Java ME applications and games for Java-based mobile phones."
