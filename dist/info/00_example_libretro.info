@@ -44,9 +44,10 @@
 # firmware0_desc = "filename (Description)" ex: firmware0_desc = "bios.gg (GameGear BIOS)"
 # Firmware path
 # firmware0_path = "filename.ext"  ex: firmware0_path = "bios.gg"
-# Firmware hash, sha1 is preferred, md5 is also accepted
+# Firmware hash, sha1 is preferred, md5 and crc are also accepted
 # firmware0_sha1 = "ffffffffffffffffffffffffffffffffffffffff"
 # firmware0_md5 = "ffffffffffffffffffffffffffffffff"
+# firmware0_crc = "ffffffff"
 # Is firmware optional or not, if not defined RetroArch will assume it is required
 # firmware0_opt = "true/false"
 
