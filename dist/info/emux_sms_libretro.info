@@ -35,6 +35,7 @@ is_experimental = "true"
 firmware_count = 1
 firmware0_desc = "bios.sms (Master System BIOS)"
 firmware0_path = "bios.sms"
+firmware0_md5 = "840481177270d5642a14ca71ee72844c"
 firmware0_opt = "false"
 notes = "(!) bios.sms (md5): 840481177270d5642a14ca71ee72844c"
 

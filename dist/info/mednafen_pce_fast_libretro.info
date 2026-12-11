@@ -23,6 +23,7 @@ savestate_features = "deterministic"
 firmware_count = 4
 firmware0_desc = "syscard3.pce (PCE-CD BIOS)"
 firmware0_path = "syscard3.pce"
+firmware0_md5 = "38179df8f4ac870017db21ebcbf53114"
 firmware0_opt = "true"
 firmware1_desc = "syscard2.pce (PCE-CD BIOS)"
 firmware1_path = "syscard2.pce"

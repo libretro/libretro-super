@@ -33,6 +33,7 @@ is_experimental = "true"
 firmware_count = 1
 firmware0_desc = "Mupen64plus/IPL.n64 (64DD BIOS)"
 firmware0_path = "Mupen64plus/IPL.n64"
+firmware0_md5 = "8d3d9f294b6e174bc7b1d2fd1c727530"
 firmware0_opt = "true"
 notes = "(!) IPL.n64 (md5): 8d3d9f294b6e174bc7b1d2fd1c727530"
 

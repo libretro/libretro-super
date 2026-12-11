@@ -35,18 +35,22 @@ firmware_count = 10
 
 firmware0_desc = "rom.db (ROM feature database)"
 firmware0_path = "rom.db"
+firmware0_sha1 = "e5414fb1c4cc7d7f5101c07e4547316779ba3d97"
 firmware0_opt = "true"
 
 firmware1_desc = "bios_CD_U.bin (Sega CD US BIOS, required for Sega CD games)"
 firmware1_path = "bios_CD_U.bin"
+firmware1_md5 = "2efd74e3232ff260e371b99f84024f7f"
 firmware1_opt = "true"
 
 firmware2_desc = "bios_CD_E.bin (Mega-CD EU BIOS, required for Sega CD games)"
 firmware2_path = "bios_CD_E.bin"
+firmware2_md5 = "e66fa1dc5820d254611fdcdba0662372"
 firmware2_opt = "true"
 
 firmware3_desc = "bios_CD_J.bin (Mega-CD JP BIOS, required for Sega CD games)"
 firmware3_path = "bios_CD_J.bin"
+firmware3_md5 = "278a9397d192149e84e820ac621a8edd"
 firmware3_opt = "true"
 
 firmware4_desc = "32X_M_BIOS.bin (32X Master SH2 BIOS, required for 32X games)"
@@ -67,6 +71,7 @@ firmware7_opt = "true"
 
 firmware8_desc = "colecovision.rom (ColecoVision BIOS)"
 firmware8_path = "colecovision.rom"
+firmware8_md5 = "2c66f5911e5b42b8ebe113403548eee7"
 firmware8_opt = "true"
 
 firmware9_desc = "laseractive_dyw_1322a.bin (LaserActive uPD ROM)"

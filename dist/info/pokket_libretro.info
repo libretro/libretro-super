@@ -27,6 +27,7 @@ libretro_saves = "true"
 firmware_count = 1
 firmware0_desc = "pocketstation.bin (PocketStation BIOS)"
 firmware0_path = "pocketstation.bin"
+firmware0_md5 = "987d643809d84631677c7b897858c892"
 firmware0_opt = "true"
 notes = "(!) pocketstation.bin (md5): 987d643809d84631677c7b897858c892"
 

@@ -35,6 +35,7 @@ is_experimental = "false"
 firmware_count = 10
 firmware0_desc = "xemu/mcpx_1.0.bin (MCPX Boot ROM)"
 firmware0_path = "xemu/mcpx_1.0.bin"
+firmware0_md5 = "d49c52a4102f6df7bcf8d0617ac475ed"
 firmware0_opt = "false"
 firmware1_desc = "xemu/Complex_4627v1.03.bin (Flash ROM / BIOS)"
 firmware1_path = "xemu/Complex_4627v1.03.bin"
