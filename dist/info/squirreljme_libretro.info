@@ -25,7 +25,7 @@ systemname = "Java ME"
 systemid = "j2me"
 
 # Name of the database that the core supports (optional):
-database = "J2ME"
+database = "Mobile - J2ME"
 
 # License of the cores source code:
 license = "MPL-2.0"
