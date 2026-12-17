@@ -1,7 +1,7 @@
 # Software Information
 display_name = "PC (PCem)"
 authors = "PCem Team"
-supported_extensions = "cfg|img|ima|vfd|flp|360|720|1200|1440|2880|fdi|iso|cue|m3u"
+supported_extensions = "cfg|img|ima|vfd|flp|360|720|1200|1440|2880|fdi|iso|cue|m3u|vhd|hdd"
 corename = "PCem"
 license = "GPLv2"
 permissions = ""
@@ -21,4 +21,4 @@ is_experimental = "true"
 savestate = "false"
 
 description = "An emulator of the IBM PC and compatibles, from the IBM 5150 PC and XT clones through the 286, 386 and 486 to Pentium and Pentium II boards, with CGA, EGA, VGA and SVGA cards, Sound Blaster, AdLib, Gravis UltraSound and the 3dfx Voodoo. Based on PCem v18. It needs PCem's ROM set in system/pcem/roms."
-notes = "(!) PCem's ROM set goes into system/pcem/roms/, as standalone PCem has it (for example pcem/roms/ami486/ami486.bin); only models whose ROMs are there are offered.|Content: a PCem machine configuration (.cfg) runs that machine; a floppy or CD image, an .m3u playlist of them, or no content runs a machine made from the core options."
+notes = "(!) PCem's ROM set goes into system/pcem/roms/, as standalone PCem has it (for example pcem/roms/ami486/ami486.bin); only models whose ROMs are there are offered.|Content: a PCem machine configuration (.cfg) runs that machine; a floppy or CD image, an .m3u playlist of them, a hard disk image (.vhd, .hdd, or an .img bigger than a floppy), or no content runs a machine made from the core options."
