@@ -1,11 +1,11 @@
 # Software Information
 display_name = "PC (PCem)"
 authors = "PCem Team"
-supported_extensions = "exe|com|bat|conf"
+supported_extensions = "cfg|img|ima|vfd|flp|360|720|1200|1440|2880|fdi|iso|cue|m3u"
 corename = "PCem"
 license = "GPLv2"
 permissions = ""
-display_version = "SVN"
+display_version = "v18"
 categories = "Emulator"
 
 # Hardware Information
@@ -14,7 +14,11 @@ systemname = "PC"
 
 # Libretro Features
 supports_no_game = "true"
+needs_fullpath = "true"
+block_extract = "true"
+disk_control = "true"
 is_experimental = "true"
 savestate = "false"
 
-description = "A port of the PCem IBM/PC emulator to libretro. This core is still very preliminary and most users will have better luck with the DOSBox-SVN/Pure cores in most cases."
+description = "An emulator of the IBM PC and compatibles, from the IBM 5150 PC and XT clones through the 286, 386 and 486 to Pentium and Pentium II boards, with CGA, EGA, VGA and SVGA cards, Sound Blaster, AdLib, Gravis UltraSound and the 3dfx Voodoo. Based on PCem v18. It needs PCem's ROM set in system/pcem/roms."
+notes = "(!) PCem's ROM set goes into system/pcem/roms/, as standalone PCem has it (for example pcem/roms/ami486/ami486.bin); only models whose ROMs are there are offered.|Content: a PCem machine configuration (.cfg) runs that machine; a floppy or CD image, an .m3u playlist of them, or no content runs a machine made from the core options."
