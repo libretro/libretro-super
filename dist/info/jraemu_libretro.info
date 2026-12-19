@@ -1,0 +1,33 @@
+# Software Information
+display_name = "JRA (JraEmu)"
+authors = "Aloys"
+supported_extensions = "jra|zip"
+corename = "jraemu"
+categories = "Emulator"
+license = "BSD-3-Clause"
+permissions = ""
+display_version = "0.1.0"
+
+# Hardware Information
+manufacturer = "MediaTek feature phones"
+systemname = "MTK Apple / JRA"
+systemid = "jra"
+
+# Libretro Features
+database = "JRA"
+supports_no_game = "false"
+firmware_count = 0
+savestate = "true"
+cheats = "false"
+input_descriptors = "false"
+memory_descriptors = "false"
+libretro_saves = "false"
+core_options = "false"
+load_subsystem = "false"
+hw_render = "false"
+needs_fullpath = "true"
+block_extract = "true"
+disk_control = "false"
+is_experimental = "false"
+
+description = "JraEmu runs MediaTek apple/JRA (.jra) feature-phone applications with a pure-Rust ARMv5/Thumb interpreter, RGB565 video, and phone keypad controls."
