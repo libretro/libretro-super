@@ -3,10 +3,10 @@ display_name = "Video Capture Device"
 authors = "Laurent LaSalle"
 supported_extensions = "vidcap"
 corename = "Video Capture Device"
-categories = "Video"
+categories = "Media player"
 license = "MIT"
 permissions = ""
-display_version = "0.5.3"
+display_version = "1.0.0"
 
 # Hardware Information
 manufacturer = "N/A"
@@ -15,16 +15,23 @@ systemid = "video_capture"
 
 # Libretro Features
 supports_no_game = "true"
+single_purpose = "true"
 savestate = "false"
+savestate_features = "null"
 cheats = "false"
 input_descriptors = "false"
 memory_descriptors = "false"
 libretro_saves = "false"
 core_options = "true"
+core_options_version = "2.0"
 load_subsystem = "false"
 hw_render = "false"
 needs_fullpath = "true"
 disk_control = "false"
-is_experimental = "true"
+is_experimental = "false"
 
-description = "Displays a live video capture device (capture card, HDMI grabber) so RetroArch shaders can be applied to external sources such as an original console hardware or VCR."
+# Firmware / BIOS
+firmware_count = 0
+notes = "(!) Windows only: video through Media Foundation, audio through WASAPI.|(!) Close OBS or any other application using the capture device first.|[1] Start it with Start Core, or load an empty .vidcap file to save core options and shader presets per source (one file per console or VCR).|[2] The capture device and audio input are picked in the core options."
+
+description = "Displays a live video capture device (capture card, HDMI grabber) so RetroArch shaders can be applied to external sources such as original console hardware or a VCR."
