@@ -1,12 +1,12 @@
 # Software Information
-display_name = "SNK - Neo Geo AES/MVS/CD (Geolith)"
+display_name = "SNK - Neo Geo AES/MVS/CD/CDZ (Geolith)"
 authors = "Rupert Carmichael"
 supported_extensions = "neo|cue|chd"
 corename = "Geolith"
 license = "BSD-3-Clause, MIT"
 permissions = ""
 categories = "Emulator"
-display_version = "0.5.0"
+display_version = "0.5.1"
 
 # Hardware Information
 manufacturer = "SNK"
@@ -47,4 +47,4 @@ firmware4_desc = "irrmaze.zip (The Irritating Maze)"
 firmware4_path = "irrmaze.zip"
 firmware4_opt = "true"
 
-description = "Geolith is a highly accurate emulator for the Neo Geo AES and MVS. Geolith uses the .NEO ROM format developed for the NeoSD, and aims to deliver a more typical home console emulator experience, though arcade mode is also fully supported."
+description = "Geolith is a highly accurate Neo Geo AES, MVS, CD, and CDZ emulator. Geolith uses the .NEO ROM format developed for the NeoSD, and aims to deliver a more typical home console emulator experience, though arcade mode is also fully supported. Geolith also supports the Neo Geo CD and CDZ, with both the bin/cue and CHD formats supported."

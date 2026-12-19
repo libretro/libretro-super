@@ -4,14 +4,14 @@ authors = "Petr Stehlik"
 supported_extensions = "xfd|atr|dcm|cas|bin|a52|zip|atx|car|rom|com|xex|m3u"
 corename = "Atari800"
 categories = "Emulator"
-license = "GPLv2"
+license = "GPL-2.0-or-later"
 permissions = ""
 
 # Hardware Information
 manufacturer = "Atari"
 systemname = "Atari 8-bit Family"
 systemid = "atari_5200"
-display_version = "7.0.0"
+display_version = "7.3.0"
 
 # Libretro Features
 database = "Atari - 5200|Atari - 8-bit Family"

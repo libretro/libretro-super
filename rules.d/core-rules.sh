@@ -925,6 +925,15 @@ libretro_rustation_name="Rustation"
 libretro_rustation_git_url="https://github.com/libretro/rustation-libretro.git"
 libretro_rustation_git_submodules="yes"
 
+include_core_riverhorse() {
+	register_module core "riverhorse"
+}
+libretro_riverhorse_name="Riverhorse"
+libretro_riverhorse_git_url="https://github.com/thenotoriousfox/riverhorse.git"
+libretro_riverhorse_git_submodules="yes"
+libretro_riverhorse_build_rule="cmake"
+libretro_riverhorse_build_args="-DCMAKE_BUILD_TYPE=Release -DBUILD_QT_FRONTEND=OFF -DBUILD_LIBRETRO_CORE=ON -DENABLE_DESKTOP_INTEGRATION=OFF -DUSE_BUNDLED_DEPENDENCIES=ON"
+
 include_core_scummvm() {
 	register_module core "scummvm" -theos_ios -ngc -ps3 -psp1 -wii
 }
@@ -1685,6 +1694,15 @@ libretro_virtualxt_git_url="https://codeberg.org/virtualxt/virtualxt.git"
 libretro_virtualxt_post_fetch_cmd="git checkout edge"
 libretro_virtualxt_build_subdir="tools/package/libretro"
 
+include_core_my386() {
+	register_module core "my386"
+}
+libretro_my386_name="My386"
+libretro_my386_git_url="https://codeberg.org/my386/my386.git"
+libretro_my386_post_fetch_cmd="git checkout edge"
+libretro_my386_build_subdir="tools/package/libretro"
+libretro_my386_build_makefile="Makefile"
+
 include_core_puzzlescript() {
 	register_module core "puzzlescript"
 }
@@ -2008,6 +2026,12 @@ libretro_eka2l1_git_submodules="yes"
 libretro_eka2l1_build_rule="cmake"
 libretro_eka2l1_build_opengl="yes"
 libretro_eka2l1_build_args="-G Ninja -DCI=ON -DEKA2L1_BUILD_LIBRETRO=ON -DEKA2L1_SCRIPTING_LUA=OFF"
+
+include_core_boytacean() {
+	register_module core "boytacean"
+}
+libretro_boytacean_name="Boytacean"
+libretro_boytacean_git_url="https://github.com/joamag/boytacean.git"
 
 # CORE RULE VARIABLES
 #

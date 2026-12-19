@@ -1,0 +1,40 @@
+# Software Information
+display_name = "Nintendo - Game Boy Advance (GBA DS)"
+authors = "kyannon|Davey-Hughes|endrift"
+supported_extensions = "gba|gb|gbc|sgb|dmg|cgb|zip|7z"
+corename = "GBA DS"
+categories = "Emulator"
+license = "GPLv3"
+permissions = ""
+display_version = "1.8"
+
+# Hardware Information
+manufacturer = "Nintendo"
+systemname = "Game Boy/Game Boy Color/Game Boy Advance"
+systemid = "game_boy_advance"
+
+# Libretro Features
+database = "Nintendo - Game Boy|Nintendo - Game Boy Color|Nintendo - Game Boy Advance"
+supports_no_game = "false"
+savestate = "true"
+savestate_features = "deterministic"
+cheats = "true"
+input_descriptors = "true"
+memory_descriptors = "false"
+libretro_saves = "true"
+core_options = "true"
+load_subsystem = "false"
+hw_render = "false"
+needs_fullpath = "true"
+block_extract = "false"
+disk_control = "false"
+is_experimental = "true"
+
+# Firmware / BIOS
+firmware_count = 1
+firmware0_desc = "gba_bios.bin (Game Boy Advance BIOS)"
+firmware0_path = "gba_bios.bin"
+firmware0_opt = "true"
+
+notes = "(!) gba_bios.bin (md5): a860e8c0b6d573d191e4ec7db1b1e4f6|The BIOS is read only with the Use BIOS File core option on; otherwise mGBA's built-in BIOS runs."
+description = "GBA DS plays Game Boy Advance games, and Game Boy and Game Boy Color ones, with a second screen made from the game's own graphics, for dual-screen handhelds and two-display setups: its map, a status screen or its HUD, captured from a hidden copy of the game, or the game's logo. Where RetroArch has video views the second screen is a view of its own (a window, another display, or beside or under the game); elsewhere both screens come in one frame, the game on top. Built on mGBA."
