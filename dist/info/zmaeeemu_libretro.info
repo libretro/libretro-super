@@ -1,0 +1,33 @@
+# Software Information
+display_name = "ZMAEE (ZmaeeEmu)"
+authors = "Aloys"
+supported_extensions = "app"
+corename = "zmaeeemu"
+categories = "Emulator"
+license = "BSD-3-Clause"
+permissions = ""
+display_version = "0.1.0"
+
+# Hardware Information
+manufacturer = "ZMAEE"
+systemname = "ZMAEE"
+systemid = "zmaee"
+
+# Libretro Features
+database = ""
+supports_no_game = "false"
+firmware_count = 0
+savestate = "false"
+cheats = "false"
+input_descriptors = "true"
+memory_descriptors = "false"
+libretro_saves = "false"
+core_options = "true"
+load_subsystem = "false"
+hw_render = "false"
+needs_fullpath = "true"
+block_extract = "false"
+disk_control = "false"
+is_experimental = "false"
+
+description = "ZmaeeEmu runs ZMAEE feature-phone .app applets with native ARM/Thumb execution and RGB565 video. Load the .app from an unpacked directory so its companion files are available to the core."
