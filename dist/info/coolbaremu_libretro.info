@@ -1,15 +1,15 @@
 # Software Information
-display_name = "Coolbar (CoolbarEmu)"
+display_name = "Coolbar - CBE (CoolbarEmu)"
 authors = "Aloys"
 supported_extensions = "cbe"
 corename = "coolbaremu"
 categories = "Emulator"
 license = "BSD-3-Clause"
 permissions = ""
-display_version = "0.2.0"
+display_version = "0.3.0"
 
 # Hardware Information
-manufacturer = "Shanghai Coolbar"
+manufacturer = "Coolbar"
 systemname = "Coolbar"
 systemid = "coolbar"
 
