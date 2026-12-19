@@ -6,7 +6,7 @@ corename = "lavaxemu"
 categories = "Emulator"
 license = "GPL-2.0-or-later"
 permissions = ""
-display_version = "0.1.0"
+display_version = "0.2.0"
 
 # Hardware Information
 manufacturer = "Various"
