@@ -1,16 +1,16 @@
 # Software Information
-display_name = "Dingoo A320 / Gemei A330 (DingooEmu)"
+display_name = "Dingoo Digital - Dingoo A320 / Gemei - Gemei A330 (DingooEmu)"
 authors = "Aloys"
 supported_extensions = "app|cc|c2s|c3s"
 corename = "dingooemu"
 categories = "Emulator"
 license = "BSD-3-Clause"
 permissions = ""
-display_version = "0.3.0"
+display_version = "0.4.0"
 
 # Hardware Information
-manufacturer = "Ingenic"
-systemname = "Dingoo A320"
+manufacturer = "Dingoo Digital|Gemei"
+systemname = "Dingoo A320 / Gemei A330"
 systemid = "dingoo-a320"
 
 # Libretro Features
