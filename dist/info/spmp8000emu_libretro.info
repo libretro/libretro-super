@@ -1,12 +1,12 @@
 # Software Information
-display_name = "SPMP8000 (SPMP8000Emu)"
+display_name = "Sunplus - SPMP8000 (SPMP8000Emu)"
 authors = "Aloys"
 supported_extensions = "bin"
 corename = "spmp8000emu"
 categories = "Emulator"
 license = "BSD-3-Clause"
 permissions = ""
-display_version = "1.0.0"
+display_version = "1.1.0"
 
 # Hardware Information
 manufacturer = "Sunplus"
