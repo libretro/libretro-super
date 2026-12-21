@@ -2004,6 +2004,15 @@ libretro_geartowns_build_platform="$FORMAT_COMPILER_TARGET_ALT"
 libretro_geartowns_build_subdir="platforms/libretro"
 libretro_geartowns_build_makefile="Makefile"
 
+include_core_geardox() {
+	register_module core "geardox"
+}
+libretro_geardox_name="geardox"
+libretro_geardox_git_url="https://github.com/drhelius/Geardox.git"
+libretro_geardox_build_platform="$FORMAT_COMPILER_TARGET_ALT"
+libretro_geardox_build_subdir="platforms/libretro"
+libretro_geardox_build_makefile="Makefile"
+
 include_core_gametank() {
 	register_module core "gametank"
 }
