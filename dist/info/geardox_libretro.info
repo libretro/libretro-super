@@ -1,0 +1,37 @@
+# Software Information
+display_name = "DOS (Geardox)"
+authors = "Nacho Sanchez"
+supported_extensions = "gdox|exe|com|bat|cue|ins|chd|iso|gog|zip|img|ima|vfd|flp|dsk|d77|d88|hdm|xdf|mfm|bin|m3u|hdd|vhd|h0|h1|h2|h3|/"
+corename = "Geardox"
+categories = "Emulator"
+license = "GPL-3.0-or-later"
+permissions = ""
+
+# Hardware Information
+manufacturer = "Microsoft"
+systemname = "DOS"
+systemid = "dos"
+
+# Libretro Features
+database = "DOS"
+supports_no_game = "true"
+savestate = "true"
+savestate_features = "deterministic"
+libretro_saves = "true"
+cheats = "false"
+input_descriptors = "true"
+memory_descriptors = "true"
+core_options = "true"
+core_options_version = "2.0"
+load_subsystem = "false"
+hw_render = "false"
+needs_fullpath = "true"
+disk_control = "true"
+is_experimental = "false"
+needs_kbd_mouse_focus = "true"
+
+# BIOS / Firmware
+firmware_count = 0
+notes = "SeaBIOS, SeaVGABIOS and FreeDOS are built in. No extra files are required.|For keyboard and mouse input, enable Game Focus (Scroll Lock by default).|Select Automatic Gamepad in Quick Menu > Controls to use the game's button layout.|For Run-Ahead, use Single Instance or Preemptive Frames. A second instance can write to the same disks.|By default, the geardox folder in the save directory holds game saves in Games and disk image copies in Disks.|It also holds DOS disks in System, BIOS settings in CMOS and keyboard mappings in Key Maps.|To use MS-DOS 5.0 to 6.22, put the setup disk images or a ZIP of them in system/geardox/msdos/.|For Gravis UltraSound, put the 4.11 install disks, a ZIP of them or the installed software in system/geardox/ultrasnd/.|For 3dfx Voodoo, put the DOS driver ZIP or GLIDE2X.OVL in system/geardox/3dfx/.|Put MT-32 or CM-32L control and PCM ROMs in system/geardox/mt32/ or system/. Any filenames work.|Put General MIDI SoundFonts (.sf2 or .sf3) in system/geardox/soundfonts/."
+
+description = "Geardox emulates 386, 486 and Pentium PCs for DOS games. Open a game folder, ZIP, .gdox descriptor or DOS program. You can also load a disk image or start at the DOS prompt. The built-in database configures the PC and launches recognized games. The core supports automatic gamepad mappings, a virtual keyboard, floppy and CD swapping, and multiplayer over network or serial links. RetroArch netplay connects up to eight PCs. It emulates CGA, EGA, VGA, Cirrus Logic SVGA, 3dfx Voodoo Graphics, AdLib, Sound Blaster, Gravis UltraSound and MPU-401 with built-in MT-32 and General MIDI synthesizers."
