@@ -779,12 +779,6 @@ libretro_vitaquake2_zaero_build_args="basegame=\"zaero\""
 libretro_vitaquake2_zaero_build_cores="vitaquake2-zaero"
 libretro_vitaquake2_zaero_dir=libretro-vitaquake2
 
-include_core_vitavoyager() {
-	register_module core "vitavoyager"
-}
-libretro_vitavoyager_name="Lilium Voyager"
-libretro_vitavoyager_git_url="https://github.com/libretro/vitaVoyager.git"
-
 include_core_vitaquake3() {
 	register_module core "vitaquake3"
 }

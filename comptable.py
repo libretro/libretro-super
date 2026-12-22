@@ -148,7 +148,6 @@ features_cores = {
     'tic80': ['little_endian'],
     'uae': ['threads'],
     'vitaquake3': ['gl1'],
-    'vitavoyager': ['gl1'],
     'yabasanshiro': ['gfxaccel']
 }
 

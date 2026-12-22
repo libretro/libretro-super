@@ -265,7 +265,6 @@ include_core_vitaquake2_rogue
 include_core_vitaquake2_xatrix
 include_core_vitaquake2_zaero
 include_core_vitaquake3
-include_core_vitavoyager
 include_core_boom3
 include_core_prboom
 include_core_ecwolf
