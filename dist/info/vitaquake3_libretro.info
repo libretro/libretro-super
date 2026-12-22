@@ -16,6 +16,7 @@ systemid = "quake_3"
 # Libretro Features
 supports_no_game = "false"
 database = "Quake III"
-savestate = "false"
+savestate = "true"
+savestate_features = "deterministic"
 
-description = "A port of the VitaQuake 3 source port of iD's ioquake3 engine to libretro. This core loads games in the *.pk3 format."
+description = "A port of the VitaQuake 3 source port of iD's ioquake3 engine to libretro. Besides Quake III: Arena it runs Team Arena, OpenArena, Q3 Rally, Urban Terror and the Holomatch multiplayer game of Star Trek: Voyager - Elite Force, chosen by the folder that the loaded *.pk3 file is in (such as baseq3, missionpack, baseoa or baseEF)."
