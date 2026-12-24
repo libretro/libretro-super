@@ -12,7 +12,7 @@ display_version = "v1"
 
 # Libretro Features
 hw_render = true
-required_hw_api = "OpenGL >= 2.0 | OpenGL ES >= 2.0 | Vulkan >= 1.0 | Direct3D >= 9.0 | Metal >= 2.0"
+required_hw_api = "OpenGL >= 2.0 | OpenGL ES >= 2.0 | Vulkan >= 1.0 | Direct3D >= 9.0 | Metal >= 1.1"
 savestate = "false"
 savestate_features = "null"
 cheats = "false"
