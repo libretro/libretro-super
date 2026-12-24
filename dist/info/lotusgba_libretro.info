@@ -1,0 +1,27 @@
+# Software information
+display_name = "Nintendo - Game Boy Advance (LotusGBA)"
+authors = "LotusGB contributors"
+supported_extensions = "gba"
+corename = "LotusGBA"
+license = "MIT"
+permissions = ""
+display_version = "0.1"
+categories = "Emulator"
+
+# Hardware information
+manufacturer = "Nintendo"
+systemname = "Game Boy Advance"
+systemid = "game_boy_advance"
+
+# Libretro features
+database = "Nintendo - Game Boy Advance"
+supports_no_game = "false"
+savestate = "false"
+cheats = "false"
+input_descriptors = "false"
+libretro_saves = "true"
+load_subsystem = "true"
+hw_render = "false"
+needs_fullpath = "false"
+disk_control = "false"
+is_experimental = "false"

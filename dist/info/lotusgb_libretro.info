@@ -1,0 +1,34 @@
+# Software information
+display_name = "Nintendo - Game Boy / Game Boy Color (LotusGB)"
+authors = "LotusGB contributors"
+supported_extensions = "gb|gbc"
+corename = "LotusGB"
+license = "MIT"
+permissions = ""
+display_version = "0.1"
+categories = "Emulator"
+
+# Hardware information
+manufacturer = "Nintendo"
+systemname = "Game Boy / Game Boy Color"
+systemid = "game_boy"
+
+# Libretro features
+database = "Nintendo - Game Boy|Nintendo - Game Boy Color"
+supports_no_game = "false"
+savestate = "true"
+cheats = "false"
+input_descriptors = "true"
+libretro_saves = "true"
+load_subsystem = "true"
+hw_render = "false"
+needs_fullpath = "false"
+disk_control = "false"
+is_experimental = "false"
+firmware0_desc = "DMG boot ROM (optional)"
+firmware0_path = "dmg_boot.bin"
+firmware0_opt = "true"
+firmware1_desc = "CGB boot ROM (optional, 2304-byte address-indexed image)"
+firmware1_path = "cgb_boot.bin"
+firmware1_opt = "true"
+firmware_count = 2
