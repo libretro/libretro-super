@@ -25,7 +25,7 @@ libretro_saves = "true"
 core_options = "true"
 core_options_version = "2.0"
 hw_render = "true"
-required_hw_api = "OpenGL >= 2.1|OpenGL ES >= 3.0"
+required_hw_api = "OpenGL >= 2.1 | OpenGL ES >= 3.0 | Vulkan >= 1.0 | Direct3D >= 9.0 | Metal >= 2.0"
 needs_fullpath = "true"
 is_experimental = "false"
 
