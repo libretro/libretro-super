@@ -1,7 +1,7 @@
 # Software Information
 display_name = "Quake II (vitaQuake 2)"
 authors = "Rinnegatamante"
-supported_extensions = "pak"
+supported_extensions = "pak|iso|img|bin|cue|ccd|zip|rar|7z"
 corename = "vitaQuake 2"
 categories = "Game"
 license = "GPLv2"
@@ -18,4 +18,4 @@ database = "Quake II"
 supports_no_game = "false"
 savestate = "false"
 
-description = "A port of the VitaQuake 2 source port of iD's Quake 2 engine to libretro. There is a separate core for each of the Quake 2 mission packs, 'Rogue', 'Zaero' and 'Xatrix'. This core is for the main game. This core loads games in the *.pak format."
+description = "A port of the VitaQuake 2 source port of iD's Quake 2 engine to libretro. There is a separate core for each of the Quake 2 mission packs, 'Rogue', 'Zaero' and 'Xatrix'. This core is for the main game. This core loads games in the *.pak format, from the image of the game's CD, or from an archive of either."
