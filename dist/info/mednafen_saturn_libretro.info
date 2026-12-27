@@ -29,7 +29,7 @@ core_options = "true"
 load_subsystem = "false"
 
 # Firmware / BIOS
-firmware_count = 4
+firmware_count = 6
 firmware0_desc = "sega_101.bin (Saturn JP BIOS)"
 firmware0_path = "sega_101.bin"
 firmware0_opt = "false"
@@ -45,6 +45,9 @@ firmware3_opt = "true"
 firmware4_desc = "stvbios.zip (Arcade Sega ST-V MAME multiple files archive)"
 firmware4_path = "stvbios.zip"
 firmware4_opt = "true"
-notes = "(!) sega_101.bin (md5): 85ec9ca47d8f6807718151cbcca8b964|(!) mpr-17933.bin (md5): 3240872c70984b6cbfda1586cab68dbe|(!) mpr-18811-mx.ic1 (md5): 255113ba943c92a54facd25a10fd780c|(!) mpr-19367-mx.ic1 (md5): 1cd19988d1d72a3e7caa0b73234c96b4|(!) stvbios.zip (md5): f5665438607ccbed46ef2ba9e303638c"
+firmware5_desc = "mpeg_card.bin (Video CD Card ROM)"
+firmware5_path = "mpeg_card.bin"
+firmware5_opt = "true"
+notes = "(!) sega_101.bin (md5): 85ec9ca47d8f6807718151cbcca8b964|(!) mpr-17933.bin (md5): 3240872c70984b6cbfda1586cab68dbe|(!) mpr-18811-mx.ic1 (md5): 255113ba943c92a54facd25a10fd780c|(!) mpr-19367-mx.ic1 (md5): 1cd19988d1d72a3e7caa0b73234c96b4|(!) stvbios.zip (md5): f5665438607ccbed46ef2ba9e303638c|(!) mpeg_card.bin (md5): b3841bb91201eee6c0db229b2c66d54c (MK-80310 v1.105, PAL), 3fee63d472f171e42220549768b6040a (T-6001C v1.002), 80179c493258d4ebbfc1091910bbbcd9 (T-6001C v2.000), b74508128abcc2aea6e449e90044740f (T-6001C v2.001), b60e88665fe63a49ce2629e8a3a01e4c (T-6002C v3.000), 821af2bdf04d9016a4149245f3bed058 (HSS-0119 v1.102), ee821d3f07b4af6168876bc64673e6cb (T-17801C v1.009), ef9de84552b8ade7fc727c200ace8d46 (T-17801C v1.011)"
 
 description = "An older fork of Mednafen's Saturn emulator (circa mid-2019 with some fixes backported from later versions), this core represents a major step forward for accurate Saturn emulation, and it runs most games with few or no noticeable glitches/anomalies. However, this accuracy comes at the price of high CPU requirements. Additionally, this core is software-rendered and does not support any increased internal resolution or other fun-but-accuracy-compromising features, unlike the other, less-accurate Saturn cores."
