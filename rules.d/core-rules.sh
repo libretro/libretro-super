@@ -632,7 +632,7 @@ libretro_stella_build_subdir="src/os/libretro"
 libretro_stella_build_makefile="Makefile"
 
 include_core_stella2023() {
-	register_module core "stella2023" -ngc -wii
+	register_module core "stella2023"
 }
 libretro_stella2023_name="Stella 2023"
 libretro_stella2023_git_url="https://github.com/libretro/stella2023.git"
