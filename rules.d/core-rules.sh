@@ -394,6 +394,15 @@ libretro_mgba_name="mGBA"
 libretro_mgba_git_url="https://github.com/libretro/mgba.git"
 libretro_mgba_build_makefile="Makefile.libretro"
 
+include_core_arq_gba() {
+	register_module core "arq_gba"
+}
+libretro_arq_gba_name="arqGBA"
+libretro_arq_gba_git_url="https://github.com/Arqulation/arqGBA.git"
+libretro_arq_gba_git_submodules="yes"
+libretro_arq_gba_build_rule="cmake"
+libretro_arq_gba_build_args="-DCMAKE_BUILD_TYPE=Release -DARQULATORS_STATIC_ZLIB=ON"
+
 include_core_video_processor() {
 	register_module core "video_processor"
 }
