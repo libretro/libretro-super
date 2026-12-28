@@ -936,6 +936,15 @@ libretro_scummvm_git_url="https://github.com/scummvm/scummvm.git"
 libretro_scummvm_build_subdir="backends/platform/libretro"
 libretro_scummvm_build_args="NO_WIP=0"
 
+include_core_arq_sat() {
+	register_module core "arq_sat"
+}
+libretro_arq_sat_name="arqSAT"
+libretro_arq_sat_git_url="https://github.com/Arqulation/arqSAT.git"
+libretro_arq_sat_git_submodules="yes"
+libretro_arq_sat_build_rule="cmake"
+libretro_arq_sat_build_args="-DCMAKE_BUILD_TYPE=Release -DARQULATORS_STATIC_ZLIB=ON"
+
 include_core_kronos() {
 	register_module core "kronos" -theos_ios -ngc -ps3 -psp1 -qnx -wii
 }
