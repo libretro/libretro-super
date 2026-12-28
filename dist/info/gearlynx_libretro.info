@@ -34,6 +34,6 @@ firmware_count = 1
 firmware0_desc = "lynxboot.img (Lynx Boot Image)"
 firmware0_path = "lynxboot.img"
 firmware0_opt = "false"
-notes = "(!) lynxboot.img (md5): fcd403db69f54290b51035d82f835e7b|lynxboot.img must be exactly 512 bytes."
+notes = "(!) lynxboot.img (md5): fcd403db69f54290b51035d82f835e7b|lynxboot.img must be exactly 512 bytes.|Turn on Select Button Rotates Screen to rotate the display and D-pad with Select.|Close and reload content after changing ComLynx Link Cable Enable or Link Players.|Save states, rewind, run-ahead, netplay and achievements are unavailable in linked sessions."
 
-description = "A port of the highly accurate Gearlynx Atari Lynx emulator to libretro. Gearlynx aims to deliver a solid emulation experience with good accuracy and performance across multiple platforms."
+description = "Gearlynx emulates the Atari Lynx I and II. It supports automatic screen rotation, EEPROM saves, GameDrive and ElCheapoSD cartridges. Link two to four systems with ComLynx using a single ROM or a different ROM for each player. Each player can rotate their own screen."
