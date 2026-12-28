@@ -60,6 +60,11 @@ build_libretro_database() {
 		echo "${1}.rdb"
 		COMMAND='${BASE_DIR}/${LIBRETRODB_BASE_DIR}/c_converter ${DBFILE} "${2}"'
 
+		#Check if meta GameTDB is there, first so that the DATs after it override it
+		if [ -f "${LIBRETRODATABASE_META_DAT_DIR}/gametdb/${1}.dat" ]; then
+			COMMAND+=' "${LIBRETRODATABASE_META_DAT_DIR}/gametdb/${1}.dat"'
+		fi
+
 		#Check if meta DAT is there
 		if [ -f "${LIBRETRODATABASE_META_DAT_DIR}/${1}.dat" ]; then
 			COMMAND+=' "${LIBRETRODATABASE_META_DAT_DIR}/${1}.dat"'
