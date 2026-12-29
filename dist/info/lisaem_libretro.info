@@ -1,0 +1,44 @@
+# Software Information
+display_name = "Apple - Lisa (LisaEm)"
+authors = "Ray Arachelian"
+supported_extensions = "dc42|image|dc|img|dsk|m3u"
+corename = "LisaEm"
+categories = "Emulator"
+license = "GPLv2"
+permissions = ""
+display_version = "1.2.7"
+
+# Hardware Information
+manufacturer = "Apple"
+systemname = "Lisa"
+systemid = "apple_lisa"
+
+# Libretro Features
+supports_no_game = "true"
+savestate = "false"
+cheats = "false"
+input_descriptors = "false"
+memory_descriptors = "false"
+libretro_saves = "false"
+core_options = "true"
+core_options_version = "1.0"
+load_subsystem = "false"
+hw_render = "false"
+needs_fullpath = "true"
+disk_control = "true"
+is_experimental = "true"
+
+# BIOS / Firmware
+firmware_count = 3
+firmware0_desc = "lisa/341-0175-h (Lisa boot ROM H, even bytes)"
+firmware0_path = "lisa/341-0175-h"
+firmware0_opt = "true"
+firmware1_desc = "lisa/341-0176-h (Lisa boot ROM H, odd bytes)"
+firmware1_path = "lisa/341-0176-h"
+firmware1_opt = "true"
+firmware2_desc = "lisa/boot.rom (Lisa boot ROM, both halves merged)"
+firmware2_path = "lisa/boot.rom"
+firmware2_opt = "true"
+notes = "(!) lisa/341-0175-h (md5): 00f1238dd6a0a045a8d92f3c824008b6|(!) lisa/341-0176-h (md5): 77ef43cc3bee73d4536da29bdf6d64f6|The boot ROM is needed: the two halves from MAME's lisa set, or both merged into lisa/boot.rom (16 KB).|A floppy (DiskCopy 4.2) is inserted while the boot ROM runs and started with Apple-2; without content the Lisa starts from its ProFile.|The ProFile, PRAM and floppy working copies go in saves/LisaEm/lisaem/."
+
+description = "Apple Lisa emulator by Ray Arachelian. Boots Lisa Office System, LisaTest, MacWorks and other Lisa floppies; a 10 MB ProFile hard disk is kept in the save directory."
