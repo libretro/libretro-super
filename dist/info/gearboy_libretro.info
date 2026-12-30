@@ -43,6 +43,6 @@ firmware2_opt = "true"
 firmware3_desc = "SGB2.sfc (Super Game Boy 2 BIOS)"
 firmware3_path = "SGB2.sfc"
 firmware3_opt = "true"
-notes = "(!) dmg_boot.bin (md5): 32fbbd84168d3482956eb3c5051637f5|(!) cgb_boot.bin (md5): dbfce9db9deaa2567f6a84fde55f9680|(!) SGB1.sfc (md5): b15ddb15721c657d82c5bab6db982ee9|(!) SGB2.sfc (md5): 8ecd73eb4edf7ed7e81aef1be80031d5|Enable DMG Bootrom or GBC Bootrom in Core Options.|SGB1.sfc or SGB2.sfc adds the Super Game Boy default palette and border.|Restart the core after changing boot ROM options."
+notes = "(!) dmg_boot.bin (md5): 32fbbd84168d3482956eb3c5051637f5|(!) cgb_boot.bin (md5): dbfce9db9deaa2567f6a84fde55f9680|(!) SGB1.sfc (md5): b15ddb15721c657d82c5bab6db982ee9|(!) SGB2.sfc (md5): 8ecd73eb4edf7ed7e81aef1be80031d5|Enable DMG Bootrom or GBC Bootrom in Core Options.|SGB1.sfc or SGB2.sfc adds the Super Game Boy default palette and border.|Restart the core after changing boot ROM options.|Close and reload content after changing Game Link Cable Enable, Barcode Boy Mode or PS/2 Keyboard Mode.|Enable Game Focus (Scroll Lock by default) to type with a PS/2 keyboard."
 
-description = "A port of the Gearboy Game Boy emulator to libretro. Gearboy is a new and highly accurate Game Boy emulator from indie/homebrew dev and all-around smart guy, drhelius. It supports Game Boy, Game Boy Color and Super Game Boy games and is an excellent choice for playing these games on a modern system."
+description = "Gearboy emulates the Game Boy, Game Boy Color and Super Game Boy. It supports Super Game Boy borders, palettes and multiplayer, MBC7 tilt controls, Barcode Boy and PS/2 keyboards. Link two Game Boy systems with one ROM or load a different game on each screen."

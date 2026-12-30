@@ -37,6 +37,6 @@ firmware0_opt = "true"
 firmware1_desc = "bios.gg (Game Gear BIOS)"
 firmware1_path = "bios.gg"
 firmware1_opt = "true"
-notes = "(!) bios.sms (md5): 840481177270d5642a14ca71ee72844c|(!) bios.gg (md5): 672e104c3be3a238301aceffc3b23fd6|Enable Master System BIOS or Game Gear BIOS in Core Options.|Restart the core after changing BIOS options."
+notes = "(!) bios.sms (md5): 840481177270d5642a14ca71ee72844c|(!) bios.gg (md5): 672e104c3be3a238301aceffc3b23fd6|Enable Master System BIOS or Game Gear BIOS in Core Options.|Restart the core after changing BIOS options.|Turn on Game Link Cable Enable and reload a Game Gear ROM, or use the 2 Player Game Gear Link subsystem."
 
-description = "A port of the highly accurate Sega 8-bit console emulator Gearsystem to libretro. This core supports Sega's Mark III, Master System, Game Gear and Game 1000 (SG-1000) consoles, along with the Othello Multivision. It faithfully emulates all of the hardware, including undocumented features of the Z80 CPU. This core is an excellent choice for emulating these consoles on a modern system."
+description = "Gearsystem emulates the Sega Master System, Mark III, Game Gear, SG-1000 and Othello Multivision. It supports two-player Game Gear link play, FM sound, light guns, paddles and the Sports Pad. SegaScope 3-D games can use a single eye, side-by-side video or red/cyan anaglyph output."
