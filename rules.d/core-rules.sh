@@ -334,6 +334,15 @@ libretro_snes9x_name="SNES9x"
 libretro_snes9x_git_url="https://github.com/libretro/snes9x.git"
 libretro_snes9x_build_subdir="libretro"
 
+include_core_arq_snes() {
+	register_module core "arq_snes"
+}
+libretro_arq_snes_name="arqSNES"
+libretro_arq_snes_git_url="https://github.com/Arqulation/arqSNES.git"
+libretro_arq_snes_git_submodules="yes"
+libretro_arq_snes_build_rule="cmake"
+libretro_arq_snes_build_args="-DCMAKE_BUILD_TYPE=Release -DARQULATORS_STATIC_ZLIB=ON"
+
 include_core_flycast() {
 	register_module core "flycast"
 }
