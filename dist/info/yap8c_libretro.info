@@ -1,0 +1,37 @@
+# Software Information
+display_name = "PICO-8 (yap8c)"
+authors = "yap8c contributors"
+supported_extensions = "p8|png"
+corename = "yap8c"
+categories = "Game engine"
+license = "GPL-3.0-or-later"
+permissions = ""
+display_version = "0.1"
+
+# Hardware Information
+manufacturer = "Lexaloffle"
+systemname = "PICO-8"
+systemid = "pico8"
+
+# Libretro Features
+database = "PICO-8"
+supports_no_game = "false"
+savestate = "true"
+savestate_features = "deterministic"
+cheats = "false"
+input_descriptors = "true"
+memory_descriptors = "false"
+libretro_saves = "false"
+core_options = "true"
+core_options_version = "1.0"
+load_subsystem = "false"
+hw_render = "false"
+needs_fullpath = "true"
+disk_control = "false"
+is_experimental = "false"
+
+# BIOS / Firmware
+firmware_count = 0
+notes = "No extra files are needed.|Keep all the files of a multi-cart game in one folder.|For games that use the keyboard, turn on Game Focus (Scroll Lock by default).|If .p8.png files open as pictures, turn off Settings > User Interface > Use Built-In Image Viewer.|To swap the O and X buttons, use the first core option.|On slow devices, try the Spread out heavy frames core option."
+
+description = "Yet Another PICO-8 Core: an open reimplementation that aims to behave exactly like PICO-8, including its CPU speed. It contains no PICO-8 code. PICO-8 is a trademark of Lexaloffle Games, who are not involved with this project."
