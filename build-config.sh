@@ -270,6 +270,7 @@ include_core_prboom
 include_core_ecwolf
 include_core_xrick
 include_core_openlara
+include_core_openmugen
 include_core_nxengine
 include_core_craft
 include_core_mrboom
