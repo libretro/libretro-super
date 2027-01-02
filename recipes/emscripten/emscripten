@@ -56,6 +56,7 @@ nestopia libretro-nestopia https://github.com/libretro/nestopia.git master YES G
 np2kai libretro-np2kai https://github.com/libretro/NP2kai.git master YES GENERIC Makefile.libretro sdl
 nxengine libretro-nxengine https://github.com/libretro/nxengine-libretro.git master YES GENERIC Makefile .
 o2em libretro-o2em https://github.com/libretro/libretro-o2em.git master YES GENERIC Makefile .
+openmugen libretro-openmugen https://github.com/humbertodias/openmugen.git main YES CMAKE Makefile build -DCMAKE_BUILD_TYPE=Release -DOM_LIBRETRO=ON -DOM_PORTABLE=ON -DOM_LUA=ON -DCMAKE_TOOLCHAIN_FILE=tools/emscripten.cmake
 picodrive libretro-picodrive https://github.com/libretro/picodrive.git master YES GENERIC Makefile.libretro .
 prboom libretro-prboom https://github.com/libretro/libretro-prboom.git master YES GENERIC_ALT Makefile .
 prosystem libretro-prosystem https://github.com/libretro/prosystem-libretro.git master YES GENERIC Makefile .

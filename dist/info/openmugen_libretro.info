@@ -1,0 +1,27 @@
+# Software Information
+display_name = "M.U.G.E.N (OpenMugen)"
+authors = "Humberto Dias"
+supported_extensions = "def"
+corename = "OpenMugen"
+categories = "Game"
+license = "MIT"
+permissions = ""
+
+# Hardware Information
+systemname = "M.U.G.E.N"
+systemid = "openmugen"
+
+# Libretro Features
+supports_no_game = "false"
+hw_render = "false"
+savestate = "false"
+cheats = "false"
+input_descriptors = "false"
+memory_descriptors = "false"
+libretro_saves = "false"
+core_options = "false"
+load_subsystem = "false"
+needs_fullpath = "true"
+disk_control = "false"
+
+description = "OpenMugen is an open-source 2D fighting game engine inspired by M.U.G.E.N. Load data/system.def from an unpacked OpenMugen data archive or M.U.G.E.N installation. Keep the surrounding directory structure intact."
