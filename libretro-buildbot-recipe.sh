@@ -389,7 +389,6 @@ build_libretro_generic_makefile() {
 				vita ) EXTRAARGS="-DCMAKE_TOOLCHAIN_FILE=${WORK}/cmake/vita.cmake" ;;
 				psp|psp1 ) EXTRAARGS="-DCMAKE_TOOLCHAIN_FILE=${WORK}/cmake/psp1.cmake" ;;
 				libnx ) EXTRAARGS="-DCMAKE_TOOLCHAIN_FILE=${WORK}/cmake/libnx.cmake" ;;
-				emscripten ) EXTRAARGS="-DCMAKE_TOOLCHAIN_FILE=$(em-config EMSCRIPTEN_ROOT)/cmake/Modules/Platform/Emscripten.cmake" ;;
 				qnx ) EXTRAARGS="-DCMAKE_TOOLCHAIN_FILE=${WORK}/cmake/blackberry.cmake" ;;
 
 				* ) EXTRAARGS="" ;;
@@ -1649,8 +1648,7 @@ if [ "${PLATFORM}" = "emscripten" ] && [ "${RA}" = "YES" ]; then
 		cp $RARCH_DIST_DIR/*.bc .
 
 		echo "BUILD CMD $HELPER ./dist-cores.sh emscripten" &> "$LOGFILE"
-		MAKEFILES="${MAKEFILES:+$MAKEFILES }$WORK/recipes/emscripten/core-flags.mk" \
-			$HELPER ./dist-cores.sh emscripten 2>&1 | tee -a "$LOGFILE"
+		$HELPER ./dist-cores.sh emscripten 2>&1 | tee -a "$LOGFILE"
 
 		RET=${PIPESTATUS[0]}
 		buildbot_handle_message "$RET" "$ENTRY_ID" "retroarch" "$jobid" "$LOGFILE"
