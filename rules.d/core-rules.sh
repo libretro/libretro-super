@@ -706,6 +706,24 @@ libretro_quicknes_name="QuickNES"
 libretro_quicknes_git_url="https://github.com/libretro/QuickNES_Core.git"
 libretro_quicknes_build_makefile="Makefile"
 
+include_core_arq_nes() {
+	register_module core "arq_nes"
+}
+libretro_arq_nes_name="arqNES"
+libretro_arq_nes_git_url="https://github.com/Arqulation/arqNES.git"
+libretro_arq_nes_git_submodules="yes"
+libretro_arq_nes_build_rule="cmake"
+libretro_arq_nes_build_args="-DCMAKE_BUILD_TYPE=Release -DARQULATORS_STATIC_ZLIB=ON"
+
+include_core_arq_nes_arcade() {
+	register_module core "arq_nes_arcade"
+}
+libretro_arq_nes_arcade_name="arqNES Arcade"
+libretro_arq_nes_arcade_git_url="https://github.com/Arqulation/arqNES.git"
+libretro_arq_nes_arcade_git_submodules="yes"
+libretro_arq_nes_arcade_build_rule="cmake"
+libretro_arq_nes_arcade_build_args="-DCMAKE_BUILD_TYPE=Release -DARQULATORS_STATIC_ZLIB=ON"
+
 include_core_nestopia() {
 	register_module core "nestopia"
 }
