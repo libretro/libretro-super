@@ -1,6 +1,6 @@
 # Software Information
 display_name = "M.U.G.E.N (OpenMugen)"
-authors = "OpenMugen contributors"
+authors = "Humberto Dias"
 supported_extensions = "def"
 corename = "OpenMugen"
 categories = "Game"
