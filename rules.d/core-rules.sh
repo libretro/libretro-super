@@ -678,12 +678,15 @@ libretro_openlara_build_subdir="src/platform/libretro"
 libretro_openlara_build_makefile="Makefile"
 
 include_core_openmugen() {
-	register_module core "openmugen" -android -ctr -emscripten -ios -ngc -ps2 -ps3 -psp1 -qnx -switch -theos_ios -tvos -vita -wii -wiiu
+	register_module core "openmugen" -android -ctr -ios -ngc -ps2 -ps3 -psp1 -qnx -switch -theos_ios -tvos -vita -wii -wiiu
 }
 libretro_openmugen_name="OpenMugen"
 libretro_openmugen_git_url="https://github.com/humbertodias/openmugen.git"
 libretro_openmugen_build_rule="cmake"
 libretro_openmugen_build_args="-DOM_LIBRETRO=ON -DOM_PORTABLE=ON -DOM_LUA=ON"
+if [ "$platform" = "emscripten" ]; then
+	libretro_openmugen_build_args+=" -DCMAKE_TOOLCHAIN_FILE=$(em-config EMSCRIPTEN_ROOT)/cmake/Modules/Platform/Emscripten.cmake"
+fi
 
 include_core_cannonball() {
 	register_module core "cannonball" -ngc -wii
